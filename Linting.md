@@ -1,11 +1,11 @@
 #Linting
-[Paths](paths)
+[Paths](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting/paths)
 Linting within the extension is supported on the following three:
 * pylint (this is the default linter used)
 * pep8
 * flake8
 
-###[Paths][paths]
+###Paths
 All samples provided here are for windows.   
 However Mac/Linux paths are also supported.
 
@@ -71,3 +71,4 @@ These mappings can be altered either in the User or Workspace settings files as 
 ```
 
 
+###[Paths][paths]
