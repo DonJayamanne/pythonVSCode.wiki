@@ -1,5 +1,5 @@
 #Linting
-[Paths](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting/paths)
+[Paths](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting#paths)
 Linting within the extension is supported on the following three:
 * pylint (this is the default linter used)
 * pep8
