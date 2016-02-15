@@ -1,4 +1,4 @@
-* [Python](test)
+* [Python Version](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Version)
 * Autocomplete/Intellisense
     +  Custom modules
 * Linting
