@@ -12,6 +12,7 @@ The following debugging capabilities are supported:
 * Expanding children 
 * Break points
 * Conditional break points
+* Pausing (breaking into) running programs
 
 ###Debugging Options/Configuration
 Debugging a standard python application is possible by adding the standard configuration settings in the launch.json file as follows:     
