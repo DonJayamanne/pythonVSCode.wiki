@@ -1,10 +1,11 @@
 #Linting
+[Paths](paths)
 Linting within the extension is supported on the following three:
 * pylint (this is the default linter used)
 * pep8
 * flake8
 
-###Paths
+###[Paths][paths]
 All samples provided here are for windows.   
 However Mac/Linux paths are also supported.
 
