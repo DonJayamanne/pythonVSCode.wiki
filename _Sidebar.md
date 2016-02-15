@@ -1,6 +1,6 @@
 * [Python Version](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Version)
-* Autocomplete/Intellisense
-    +  Custom modules
+* [Autocomplete/Intellisense](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
+    +  [Custom modules](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
 * Linting
 * * Pylint
 * * pep8
