@@ -1,10 +1,10 @@
 #Linting
 Linting within the extension is supported on the following three:
 * [Pylint](#pylint) (this is the default linter used)
-* pep8
-* flake8
+* Pep8(#pep8)
+* Flake8(#flake8)
 
-###Paths
+###Paths-
 All samples provided here are for windows.   
 However Mac/Linux paths are also supported.
 
@@ -69,5 +69,44 @@ These mappings can be altered either in the User or Workspace settings files as 
 "python.linting.pylintCategorySeverity.convention": "Information"
 ```
 
+###Pep8
+As mentioned previously, usage of this linter is turned off by the extension.    
 
-###[Paths][paths]
+**Installing Pep8**
+For this to work properly ensure Pep8 is installed locally.    
+You can easily install pep8 as follows:    
+```pip install pep8```
+
+**Enabling/Disabling pep8**
+If the pep8 linter is to be used by the extension, then enable it as follows either in the User or Workspace settings file:    
+```json
+"python.linting.pep8Enabled": true
+```
+
+**Custom Path**
+It is assumed that the path to pep8 is set in the current path.   
+If this is not the case or you wish to use another version of pep8, all you need to do is configure the path as follows either in the User or Workspace settings file:    
+```json
+"python.linting.pep8Path": "c:/customPath/pep8.exe"
+```
+
+###Flake8
+As mentioned previously, usage of this linter is turned off by the extension.    
+
+**Installing Flake8**
+For this to work properly ensure Flake8 is installed locally.    
+You can easily install flake8 as follows:    
+```pip install flake8```
+
+**Enabling/Disabling flake8**
+If the flake8 linter is to be used by the extension, then enable it as follows either in the User or Workspace settings file:    
+```json
+"python.linting.flake8Enabled": true
+```
+
+**Custom Path**
+It is assumed that the path to flake8 is set in the current path.   
+If this is not the case or you wish to use another version of pep8, all you need to do is configure the path as follows either in the User or Workspace settings file:    
+```json
+"python.linting.flake8Path": "c:/customPath/flake8.exe"
+```
