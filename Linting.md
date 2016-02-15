@@ -95,6 +95,10 @@ If this is not the case or you wish to use another version of pep8, all you need
 "python.linting.pep8Path": "c:/customPath/pep8.exe"
 ```
 
+**Custom Configuration**
+The options are read from the [pep8] section of the tox.ini file or the setup.cfg file located in any parent folder of the path(s) being processed.   
+For further details refer the following [Options](http://pep8.readthedocs.org/en/latest/intro.html).
+
 ###Flake8
 As mentioned previously, usage of this linter is turned off by the extension.    
 
@@ -115,3 +119,8 @@ If this is not the case or you wish to use another version of pep8, all you need
 ```json
 "python.linting.flake8Path": "c:/customPath/flake8.exe"
 ```
+
+**Custom Configuration**
+The user settings are read from the ~/.config/flake8 file (or the ~/.flake8 file on Windows).    
+At the project level, a tox.ini file or a setup.cfg file is read if present. Only the first file is considered. If this file does not have a [flake8] section, no project specific configuration is loaded.   
+For further details refer [Configuration](http://flake8.readthedocs.org/en/latest/config.html).
