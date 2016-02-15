@@ -3,6 +3,10 @@
 At the moment shebang is not supported.
 Until then the version of python used for standard editor functions (intellisense, linting, formatting, etc.) and debugging needs to be configured individually.
 
+###Paths
+All samples provided here are for windows.   
+However Mac/Linux paths are also supported.
+
 ### Python Version used for Intellisense, Autocomplete, Linting, Formatting, etc
 The same python interpreter is used for intellisense, autocomplete, linting, formatting, etc. (everything other than debugging). The standard interpreter used is the first "python" interpreter encountered in the current path.
 If a different version is to be used, this can be configured in one of two ways:
