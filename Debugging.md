@@ -13,7 +13,7 @@ The following debugging capabilities are supported:
 * Break points
 * Conditional break points
 
-###Standard Debugging
+###Debugging Options/Configuration
 Debugging a standard python application is possible by adding the standard configuration settings in the launch.json file as follows:     
 ```json
 {
