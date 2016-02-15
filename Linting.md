@@ -1,10 +1,10 @@
 #Linting
 Linting within the extension is supported on the following three:
 * [Pylint](#pylint) (this is the default linter used)
-* Pep8(#pep8)
-* Flake8(#flake8)
+* [Pep8](#pep8)
+* [Flake8](#flake8)
 
-###Paths-
+###Paths
 All samples provided here are for windows.   
 However Mac/Linux paths are also supported.
 
@@ -68,6 +68,11 @@ These mappings can be altered either in the User or Workspace settings files as 
 ```json
 "python.linting.pylintCategorySeverity.convention": "Information"
 ```
+
+**Custom Configuration**
+You can customize the linter by providing a configuration file for pylint and placing it in the necessary location.   
+For instance you could place a pylintrc or .pylintrc file in the workspace folder.
+For further details please refer [Pylint Command Line Options](https://docs.pylint.org/run.html)
 
 ###Pep8
 As mentioned previously, usage of this linter is turned off by the extension.    
