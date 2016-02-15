@@ -1,6 +1,6 @@
 #Linting
 Linting within the extension is supported on the following three:
-* [Pylint](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting#Pylint) (this is the default linter used)
+* [Pylint](#Pylint) (this is the default linter used)
 * pep8
 * flake8
 
