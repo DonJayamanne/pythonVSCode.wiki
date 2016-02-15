@@ -74,6 +74,12 @@ You can customize the linter by providing a configuration file for pylint and pl
 For instance you could place a pylintrc or .pylintrc file in the workspace folder.
 For further details please refer [Pylint Command Line Options](https://docs.pylint.org/run.html)
 
+**Pylint Plugins**
+Custom plugins such as pylint plugin for Django can be easily used by modifying the User or Workspace settings as follows:   
+```json
+"python.linting.pylintPath": "pylint --load-plugins pylint_django"
+```
+
 ###Pep8
 As mentioned previously, usage of this linter is turned off by the extension.    
 
