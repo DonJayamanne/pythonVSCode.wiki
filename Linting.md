@@ -1,6 +1,6 @@
 #Linting
 Linting within the extension is supported on the following three:
-* [Pylint](#Pylint) (this is the default linter used)
+* [Pylint](#pylint) (this is the default linter used)
 * pep8
 * flake8
 
