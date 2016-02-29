@@ -9,3 +9,4 @@
     + [yapf](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting#yapf)
     + [autopep8](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting#autopep8)
 * [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
+* [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
