@@ -1,4 +1,4 @@
-# Python Version
+# Python Path and Version
 
 At the moment shebang is not supported.
 Until then the version of python used for standard editor functions (intellisense, linting, formatting, etc.) and debugging needs to be configured individually.
