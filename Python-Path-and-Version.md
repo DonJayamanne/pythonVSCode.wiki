@@ -1,6 +1,6 @@
 # Python Path and Version
 
-At the moment shebang is not supported.
+At the moment shebang is supported only on Windows.
 Until then the version of python used for standard editor functions (intellisense, linting, formatting, etc.) and debugging needs to be configured individually.
 
 ###Paths
