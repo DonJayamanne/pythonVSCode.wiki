@@ -23,7 +23,7 @@ Ensure to specify the fully qualified name of the python executable.
 ```
 
 ### Python Version used for debugging
-Details on configuration settings for debugging can be found here [Debugging]().    
+Details on configuration settings for debugging can be found here [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging).    
 Simply provide the fully qualified path to the python executable in the "python" setting within the configuration settings in the **launch.json** file as follows:
 ```json
 {
