@@ -20,6 +20,7 @@ Debugging a standard python application is possible by adding the standard confi
 {
     "name": "Python",
     "type": "python",
+    "pythonPath":"python", 
     "request": "launch",
     "stopOnEntry": true,
     "externalConsole":false,
@@ -28,7 +29,8 @@ Debugging a standard python application is possible by adding the standard confi
         "WaitOnAbnormalExit",
         "WaitOnNormalExit",
         "RedirectOutput"
-    ]
+    ],
+    "env": {"name":"value"}
 }
 ```
 
@@ -64,3 +66,7 @@ If this setting is missing, then all output from the program (such as those gene
 
 If the setting **externalConsole** is enabled, then the suggestion would be to remove the setting "RedirectOutput" from this list.   
 This is because the output from the program will be displayed on the console window, and there's no need for this information to be duplicated on the debugger output window.
+
+####env
+The setting "env", can be used to set custom environment variables for the debugger process.   
+If this setting is missing, then no additional environment variables are set. Whether this is set or not, the debugger process will inherit the environment variables.
