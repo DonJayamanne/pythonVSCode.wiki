@@ -21,6 +21,22 @@ Ensure to specify the fully qualified name of the python executable.
 ```json
 "python.pythonPath": "c:/python27/python.exe"
 ```
+## Virtual Environment
+If using a Virtual Environment, ensure the path to the python interpreter is set in python.pythonPath as defined above.
+For code Intellisense, Auto complete and the like to work, you will also need to configure the python.autoComplete.extraPaths, on top of the python.pythonPath as follows:
+```json
+{
+    "python.pythonPath": "/home/xxx/dev/ala/venv/bin/python",
+    "python.autoComplete.extraPaths": [
+        "/home/xxx/dev/ala/venv/lib/python2.7",
+        "/home/xxx/dev/ala/venv/lib/python2.7/site-packages"
+     ]
+}
+```
+
+Unfortunately the python.pythonPath is not used by the Linters when dealing with a Virtual Environment.
+For the moment, you will need to ensure the fully qualified path to the linters are provided.
+This will be fixed in a future release [#148](https://github.com/DonJayamanne/pythonVSCode/issues/148).
 
 ### Python Version used for debugging
 Details on configuration settings for debugging can be found here [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging).    
@@ -40,7 +56,3 @@ Simply provide the fully qualified path to the python executable in the "python"
     ]
 }
 ```
-
-### Virtual Environments
-Virtual Environments are supported and configuring the settings.json and launch.json can be a little tricky to get everything working.
-Please follow the instructions in [Virtual Environment](https://github.com/DonJayamanne/pythonVSCode/wiki/Virtual-Environments) page.
