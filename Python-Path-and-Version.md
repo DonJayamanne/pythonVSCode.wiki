@@ -40,3 +40,7 @@ Simply provide the fully qualified path to the python executable in the "python"
     ]
 }
 ```
+
+### Virtual Environments
+Virtual Environments are supported and configuring the settings.json and launch.json can be a little tricky to get everything working.
+Please follow the instructions in [Virtual Environment](https://github.com/DonJayamanne/pythonVSCode/wiki/Virtual-Environments) page.
