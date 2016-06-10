@@ -1,5 +1,4 @@
 * [Python Path and Version](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version)
-    +  [Virtual Environments](https://github.com/DonJayamanne/pythonVSCode/wiki/Virtual-Environments)
 * [Autocomplete/Intellisense](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
     +  [Custom modules](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
 * [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting)
