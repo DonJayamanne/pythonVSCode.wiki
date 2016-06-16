@@ -1,6 +1,24 @@
 # Welcome
 Welcome to the wiki for the Visual Studio Code (VSCode) extension "Python".
 
-[Configuring the extension and working with Virtual Environments](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version)
+* [Python Path and Version](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version)
+* [Autocomplete/Intellisense](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
+    +  [Custom modules](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
+* [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting)
+    + [Pylint](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting#pylint8)
+    + [pep8](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting#pep8)
+    + [Flake8](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting#flake8)
+* [Formatting](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting)
+    + [yapf](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting#yapf)
+    + [autopep8](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting#autopep8)
+* [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
+* [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
+* Troubleshooting
+    + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger-issues)
+    + Virtual Environments
+    + Intellisense and Code Completion
+    + Linting
+    + Formatting
+    + Others
 
 If any part of the documentation is incomplete or incorrect, please notify the author as an issue.
