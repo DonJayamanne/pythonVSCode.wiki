@@ -21,8 +21,18 @@ Ensure to specify the fully qualified name of the python executable.
 ```json
 "python.pythonPath": "c:/python27/python.exe"
 ```
-## Virtual Environment
-If using a Virtual Environment, ensure the path to the python interpreter is set in python.pythonPath as defined above.
+## Virtual Environments
+If using a Virtual Environment, there are two approaches to to getting this extension working in a particular Virtual Environment. If not using any virtual environment, then proceed to [Option 2](#option2v).
+
+### Option 1<a name="option1v"></a>: Activate the Virtual Environment from your Terminal/Command Window and then launch VS Code.
+1. Ensure none of the Python paths are configured in the settings.json file (leave them to their defaults).
+2. Open your terminal (command) window and activate the relevant Python environment
+3. Next, launch VS Code from that terminal (command window) session.
+```
+(venv) ter@minal:~$ code project_folder/
+```
+
+### Option 2<a name="option2v"></a>: Ensure the path to the python interpreter is set in python.pythonPath as defined above.
 For code Intellisense, Auto complete and the like to work, you will also need to configure the python.autoComplete.extraPaths, on top of the python.pythonPath as follows:
 ```json
 {
@@ -40,6 +50,12 @@ This will be fixed in a future release [#148](https://github.com/DonJayamanne/py
 
 ### Python Version used for debugging
 Details on configuration settings for debugging can be found here [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging).    
+
+If using a Virtual Environment, there are two approaches to to getting this extension working in a particular Virtual Environment. If not using any virtual environment, then proceed to [Option 2](#option2d).
+
+###Option 1: See [Option 1](#option1v) in configuring Virtual Environment.
+
+###Option 2: Configure the **launch.json** file.<a name="option2d"></a>
 Simply provide the fully qualified path to the python executable in the "python" setting within the configuration settings in the **launch.json** file as follows:
 ```json
 {
