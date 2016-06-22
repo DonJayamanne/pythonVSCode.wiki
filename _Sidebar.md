@@ -13,7 +13,7 @@
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger-issues)
     + Virtual Environments
-    + Intellisense and Code Completion
+    + [Intellisense and Code Completion](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Intellisense-Autocompletion)
     + [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Linting)
     + Formatting
     + Others
