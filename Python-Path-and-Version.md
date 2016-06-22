@@ -21,6 +21,7 @@ There are two approaches to to getting this extension working in a particular Vi
     "python.pythonPath": "/home/xxx/dev/ala/venv/bin/python"
 }
 ```
+**Finally, restart VS Code, necessary for intellisense to work (future release will not require a restart)**  
 **Ensure the libraries/modules you plan on using for linting are also installed within this virtual environment.**
 
 ### Option 2<a name="option1v"></a>: Activate the Virtual Environment from your Terminal/Command Window and then launch VS Code.
