@@ -15,7 +15,7 @@ Welcome to the wiki for the Visual Studio Code (VSCode) extension "Python".
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger-issues)
-    + Virtual Environments
+    + [Virtual Environments](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Virtual-Environments)
     + [Intellisense and Code Completion](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Intellisense-Autocompletion)
     + [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Linting)
     + Formatting
