@@ -7,7 +7,7 @@ Look at the debugger console for any error messages displayed.
 Look at the [Debugger Tools](https://github.com/Microsoft/vscode/wiki/How-to-Contribute#using-the-chrome-developer-tools) console output for any errors.
 
 **Cause: The path to the python executable is incorrect**   
-Solution: [Configure the path to the python executable in the settings.json](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version) also covered [here](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging#pythonpath)     
+Solution: [Configure the path to the python executable in the launch.json](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version#python-version-used-for-debugging)   
 Remember to re-start VS Code once done (this won't be necessary in a future release).  
 
 **Cause: Invalid expressions in watch window**   
