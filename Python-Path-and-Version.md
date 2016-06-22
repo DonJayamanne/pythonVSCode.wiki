@@ -3,60 +3,43 @@
 At the moment shebang is supported only on Windows.
 Until then the version of python used for standard editor functions (intellisense, linting, formatting, etc.) and debugging needs to be configured individually.
 
-###Paths
-All samples provided here are for windows.   
-However Mac/Linux paths are also supported.
-
 ### Python Version used for Intellisense, Autocomplete, Linting, Formatting, etc
 The same python interpreter is used for intellisense, autocomplete, linting, formatting, etc. (everything other than debugging). The standard interpreter used is the first "python" interpreter encountered in the current path.
-If a different version is to be used, this can be configured in one of two ways:
 
-* Configure the path to the python interpreter in the **User Settings file (settings.json)** as follows.    
-Ensure to specify the fully qualified name of the python executable.
+If a specific version is to be used, then configure the path to the python interpreter in the **User or Workspace Settings file (settings.json)** as follows.    
+Ensure to specify the fully qualified name of the python executable (Mac and Linux supported).
 ```json
 "python.pythonPath": "c:/python27/python.exe"
 ```
-* Configure the path to the python interpreter in the **Workspace Settings file (settings.json)** as follows.     
-Ensure to specify the fully qualified name of the python executable.
-```json
-"python.pythonPath": "c:/python27/python.exe"
-```
+
 ## Virtual Environments
-If using a Virtual Environment, there are two approaches to to getting this extension working in a particular Virtual Environment. If not using any virtual environment, then proceed to [Option 2](#option2v).
+There are two approaches to to getting this extension working in a particular Virtual Environment.
 
-### Option 1<a name="option1v"></a>: Activate the Virtual Environment from your Terminal/Command Window and then launch VS Code.
-1. Ensure none of the Python paths are configured in the settings.json file (leave them to their defaults).
-2. Open your terminal (command) window and activate the relevant Python environment
-3. Next, launch VS Code from that terminal (command window) session.
-```
-(venv) ter@minal:~$ code project_folder/
-```
-
-### Option 2<a name="option2v"></a>: Ensure the path to the python interpreter is set in python.pythonPath as defined above.
-For code Intellisense, Auto complete and the like to work, you will also need to configure the python.autoComplete.extraPaths, on top of the python.pythonPath as follows:
+### Option 1<a name="option2v"></a>: Ensure the path to the python interpreter is set in python.pythonPath as defined previously.
 ```json
 {
-    "python.pythonPath": "/home/xxx/dev/ala/venv/bin/python",
-    "python.autoComplete.extraPaths": [
-        "/home/xxx/dev/ala/venv/lib/python2.7",
-        "/home/xxx/dev/ala/venv/lib/python2.7/site-packages"
-     ]
+    "python.pythonPath": "/home/xxx/dev/ala/venv/bin/python"
 }
 ```
+**Ensure the libraries/modules you plan on using for linting are also installed within this virtual environment.**
 
-Unfortunately the python.pythonPath is not used by the Linters when dealing with a Virtual Environment.
-For the moment, you will need to ensure the fully qualified path to the linters are provided.
-This will be fixed in a future release [#148](https://github.com/DonJayamanne/pythonVSCode/issues/148).
+### Option 2<a name="option1v"></a>: Activate the Virtual Environment from your Terminal/Command Window and then launch VS Code.
+1. **Ensure none of the Python paths are configured in the settings.json file (leave them to their defaults).**
+2. Open your terminal (command) window and activate the relevant Python environment
+3. **Close all instances of VS Code**  
+3. Next, launch VS Code from that same terminal (command window) session  
+```
+(venv) ter@minal:~$ code .
+```
 
 ### Python Version used for debugging
 Details on configuration settings for debugging can be found here [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging).    
 
-If using a Virtual Environment, there are two approaches to to getting this extension working in a particular Virtual Environment. If not using any virtual environment, then proceed to [Option 2](#option2d).
+Configuring the version of the python executable is identical to the previous steps.  
+**However** instead of configuring the path in the settings file, you will instead be configuring the path in the launch.json file.
 
-###Option 1: See [Option 1](#option1v) in configuring Virtual Environment.
+Once again, this is optional. If you have launched the VS Code from within the activated virtual environment, then this isn't necessary.
 
-###Option 2: Configure the **launch.json** file.<a name="option2d"></a>
-Simply provide the fully qualified path to the python executable in the "python" setting within the configuration settings in the **launch.json** file as follows:
 ```json
 {
     "name": "Python",
