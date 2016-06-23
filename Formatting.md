@@ -21,7 +21,8 @@ pip install --upgrade autopep8
 ```
 
 **Custom Path**
-It is assumed that the path to autopep8 is set in the current path.   
+This is generally unnecessary. As the Extension will resolve the path to the formatter based on Python executable being used or configured in python.pythonPath of settings.json. If this cannot be found, then the formatter will be resolved based on the current environment Path settings.
+
 If this is not the case or you wish to use another version of autopep8, all you need to do is configure the path as follows either in the User or Workspace settings file:    
 ```json
 "python.formatting.autopep8Path": "c:/path/autopep8.exe"
@@ -34,10 +35,17 @@ You can configure the format provider by changing a setting in the User or Works
 ```
 
 **Custom Path**
-It is assumed that the path to yapf is set in the current path.   
+This is generally unnecessary. As the Extension will resolve the path to the formatter based on Python executable being used or configured in python.pythonPath of settings.json. If this cannot be found, then the formatter will be resolved based on the current environment Path settings.
+
 If this is not the case or you wish to use another version of yapf, all you need to do is configure the path as follows either in the User or Workspace settings file:    
 ```json
 "python.formatting.yapfPath": "c:/yapfPath/yapf.exe"
+```
+
+**Custom arguments to Yapf**
+Custom arguments can be passed into yaps by configuring the settings in the User or Workspace settings as follows:   
+```json
+"python.formatting.yapfArgs": ["--style='{based_on_style: chromium, indent_width: 4}'"]
 ```
 
 **Installing Yapf**
