@@ -11,7 +11,7 @@
 * [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
-    + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger-issues)
+    + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
     + [Virtual Environments](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Virtual-Environments)
     + [Intellisense and Code Completion](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Intellisense-Autocompletion)
     + [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Linting)
