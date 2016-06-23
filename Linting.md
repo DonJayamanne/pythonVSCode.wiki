@@ -1,8 +1,10 @@
 #Linting
-Linting within the extension is supported on the following three:
+Linting within the extension is supported on the following:
 * [Pylint](#pylint) (this is the default linter used)
 * [Pep8](#pep8)
 * [Flake8](#flake8)
+* [pydocstyle](#pydocstyle)
+* [prospector](#prospector)
 
 ###Paths
 All samples provided here are for windows.   
@@ -17,12 +19,6 @@ If you wish to turn this off, you could do so either in the User Settings or the
 Enabling/disabling could be done by configuring the following property in either one of (User or Workspace settings file) as follows:    
 ```json
 "python.linting.enabled": true
-```
-
-**The extension will run the linter as changes are made.**   
-If this is deemed annoying, this can easily be turned off, once again either within the User or Workspace Settings files with the following configuration change:    
-```json
-"python.linting.lintOnTextChange": false
 ```
 
 **The extension will run the linter when ever a file is saved.**   
@@ -52,7 +48,9 @@ If the pylint linter is not to be used by the extension, then disable it as foll
 ```
 
 **Custom Path**
-It is assumed that the path to pylint is set in the current path.   
+This is generally unnecessary. As the Extension will resolve the path to the linter based on Python executable being used or configured in python.pythonPath of settings.json.
+It is however necessary that the linter be installed within the corresponding Python environment.
+
 If this is not the case or you wish to use another version of pylint, all you need to do is configure the path as follows either in the User or Workspace settings file:    
 ```json
 "python.linting.pylintPath": "c:/customPath/pylint.exe"
@@ -74,10 +72,10 @@ You can customize the linter by providing a configuration file for pylint and pl
 For instance you could place a pylintrc or .pylintrc file in the workspace folder.
 For further details please refer [Pylint Command Line Options](https://docs.pylint.org/run.html)
 
-**Pylint Plugins**
+**Pylint Plugins or custom arguments to PyLint**
 Custom plugins such as pylint plugin for Django can be easily used by modifying the User or Workspace settings as follows:   
 ```json
-"python.linting.pylintPath": "pylint --load-plugins pylint_django"
+"python.linting.pylintArgs": ["--load-plugins pylint_django"]
 ```
 
 ###Pep8
@@ -95,7 +93,9 @@ If the pep8 linter is to be used by the extension, then enable it as follows eit
 ```
 
 **Custom Path**
-It is assumed that the path to pep8 is set in the current path.   
+This is generally unnecessary. As the Extension will resolve the path to the linter based on Python executable being used or configured in python.pythonPath of settings.json.
+It is however necessary that the linter be installed within the corresponding Python environment.
+
 If this is not the case or you wish to use another version of pep8, all you need to do is configure the path as follows either in the User or Workspace settings file:    
 ```json
 "python.linting.pep8Path": "c:/customPath/pep8.exe"
@@ -120,7 +120,9 @@ If the flake8 linter is to be used by the extension, then enable it as follows e
 ```
 
 **Custom Path**
-It is assumed that the path to flake8 is set in the current path.   
+This is generally unnecessary. As the Extension will resolve the path to the linter based on Python executable being used or configured in python.pythonPath of settings.json.
+It is however necessary that the linter be installed within the corresponding Python environment.
+
 If this is not the case or you wish to use another version of pep8, all you need to do is configure the path as follows either in the User or Workspace settings file:    
 ```json
 "python.linting.flake8Path": "c:/customPath/flake8.exe"
