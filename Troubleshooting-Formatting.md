@@ -13,7 +13,7 @@ Solution: Identify the Python environment (executable) [configured in settings.j
 Solution: If you have provided a custom path to the formatter in settings.json, then ensure this file path exist.
 
 **Cause: Custom arguments have been configured in the corresponding 'path' setting**   
-Solution: Custom formatter arguments have been defined incorrectly in the **python.linting.xxxPath" setting as follows:
+Solution: Custom formatter arguments have been defined incorrectly in the **python.formatting.xxxPath" setting as follows:
 ```json
 "python.formatting.yapfPath": "yapf --style='{based_on_style: chromium, indent_width: 4}'"
 ```
