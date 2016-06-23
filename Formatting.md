@@ -45,7 +45,7 @@ If this is not the case or you wish to use another version of yapf, all you need
 **Custom arguments to Yapf**
 Custom arguments can be passed into yaps by configuring the settings in the User or Workspace settings as follows:   
 ```json
-"python.formatting.yapfArgs": ["--style='{based_on_style: chromium, indent_width: 4}'"]
+"python.formatting.yapfArgs": ["--style", "{based_on_style: chromium, indent_width: 20}"]
 ```
 
 **Installing Yapf**
