@@ -15,5 +15,5 @@
     + [Virtual Environments](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Virtual-Environments)
     + [Intellisense and Code Completion](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Intellisense-Autocompletion)
     + [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Linting)
-    + Formatting
+    + [Formatting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Formatting)
     + Others
