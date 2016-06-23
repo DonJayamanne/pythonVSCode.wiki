@@ -48,8 +48,7 @@ If the pylint linter is not to be used by the extension, then disable it as foll
 ```
 
 **Custom Path**
-This is generally unnecessary. As the Extension will resolve the path to the linter based on Python executable being used or configured in python.pythonPath of settings.json.
-It is however necessary that the linter be installed within the corresponding Python environment.
+This is generally unnecessary. As the Extension will resolve the path to the formatter based on Python executable being used or configured in python.pythonPath of settings.json. If this cannot be found, then the formatter will be resolved based on the current environment Path settings.
 
 If this is not the case or you wish to use another version of pylint, all you need to do is configure the path as follows either in the User or Workspace settings file:    
 ```json
@@ -93,8 +92,7 @@ If the pep8 linter is to be used by the extension, then enable it as follows eit
 ```
 
 **Custom Path**
-This is generally unnecessary. As the Extension will resolve the path to the linter based on Python executable being used or configured in python.pythonPath of settings.json.
-It is however necessary that the linter be installed within the corresponding Python environment.
+This is generally unnecessary. As the Extension will resolve the path to the formatter based on Python executable being used or configured in python.pythonPath of settings.json. If this cannot be found, then the formatter will be resolved based on the current environment Path settings.
 
 If this is not the case or you wish to use another version of pep8, all you need to do is configure the path as follows either in the User or Workspace settings file:    
 ```json
@@ -120,8 +118,7 @@ If the flake8 linter is to be used by the extension, then enable it as follows e
 ```
 
 **Custom Path**
-This is generally unnecessary. As the Extension will resolve the path to the linter based on Python executable being used or configured in python.pythonPath of settings.json.
-It is however necessary that the linter be installed within the corresponding Python environment.
+This is generally unnecessary. As the Extension will resolve the path to the formatter based on Python executable being used or configured in python.pythonPath of settings.json. If this cannot be found, then the formatter will be resolved based on the current environment Path settings.
 
 If this is not the case or you wish to use another version of pep8, all you need to do is configure the path as follows either in the User or Workspace settings file:    
 ```json
