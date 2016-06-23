@@ -19,6 +19,6 @@ Solution: Custom formatter arguments have been defined incorrectly in the **pyth
 ```
 Defining command line arguments in this manner is not supported, instead it will have to be defined as follows:
 ```json
-"python.formatting.yapfArgs": ["--style='{based_on_style: chromium, indent_width: 4}'"]
+"python.formatting.yapfArgs": ["--style", "{based_on_style: chromium, indent_width: 20}"]
 ```
 For further information on configuring Formatters can be found [here](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting).
