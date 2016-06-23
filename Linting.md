@@ -74,7 +74,7 @@ For further details please refer [Pylint Command Line Options](https://docs.pyli
 **Pylint Plugins or custom arguments to PyLint**
 Custom plugins such as pylint plugin for Django can be easily used by modifying the User or Workspace settings as follows:   
 ```json
-"python.linting.pylintArgs": ["--load-plugins pylint_django"]
+"python.linting.pylintArgs": ["--load-plugins", "pylint_django"]
 ```
 
 ###Pep8
