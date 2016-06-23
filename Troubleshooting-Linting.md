@@ -23,3 +23,26 @@
 4. Close all instances of VS Code  
 5. Launch VS Code from within this terminal window  
    (this will ensure the VS Code process will inherit all of the Virtual Env environment settings)  
+
+### 2. Linting with xxx failed. ... 
+Listing could fail due to a number of reasons. Please check each of the following.
+
+**Cause: The path to the python executable is incorrect**   
+Solution: [Configure the path to the python executable in the settings.json](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version#python-path-and-version)   
+
+**Cause: The linter has not been installed in the Python environment being used**   
+Solution: Identify the Python environment (executable) [configured in settings.json](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version#python-path-and-version). Next install the linter(s) against this Python environment (use the corresponding Pip).
+
+**Cause: The Path to the linter is incorrect**   
+Solution: If you have provided a custom path to the linter in settings.json, then ensure this file path exist.
+
+**Cause: Custom arguments have been configured in the corresponding 'path' setting**   
+Solution: Custom linter arguments have been defined incorrectly in the **python.linting.xxxPath" setting as follows:
+```json
+"python.linting.pylintPath": "pylint --load-plugins pylint_django"
+```
+A breaking change has been introduced that will require you to define custom arguments as follows:
+```json
+"python.linting.pylintArgs": ["--load-plugins pylint_django"]
+```
+For further information on configuring Linters can be found [here](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting).
