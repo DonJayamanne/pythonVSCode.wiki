@@ -43,6 +43,6 @@ Solution: Custom linter arguments have been defined incorrectly in the **python.
 ```
 Defining command line arguments in this manner is not supported, instead it will have to be defined as follows:
 ```json
-"python.linting.pylintArgs": ["--load-plugins pylint_django"]
+"python.linting.pylintArgs": ["--load-plugins", "pylint_django"]
 ```
 For further information on configuring Linters can be found [here](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting).
