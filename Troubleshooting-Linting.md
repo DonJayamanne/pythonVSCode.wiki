@@ -41,7 +41,7 @@ Solution: Custom linter arguments have been defined incorrectly in the **python.
 ```json
 "python.linting.pylintPath": "pylint --load-plugins pylint_django"
 ```
-A breaking change has been introduced that will require you to define custom arguments as follows:
+A breaking was introduced in version 0.3.12 that will require you to define custom arguments as follows:
 ```json
 "python.linting.pylintArgs": ["--load-plugins pylint_django"]
 ```
