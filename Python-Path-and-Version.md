@@ -1,8 +1,5 @@
 # Python Path and Version
 
-At the moment shebang is supported only on Windows.
-Until then the version of python used for standard editor functions (intellisense, linting, formatting, etc.) and debugging needs to be configured individually.
-
 ### Python Version used for Intellisense, Autocomplete, Linting, Formatting, etc
 The same python interpreter is used for intellisense, autocomplete, linting, formatting, etc. (everything other than debugging). The standard interpreter used is the first "python" interpreter encountered in the current path.
 
