@@ -11,3 +11,10 @@ Remember to re-start VS Code once done (this won't be necessary in a future rele
 The custom module hasn't been installed using Pip.  
 Solution: [Configure the settings.json to include this custom location for autocompletion to work](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)     
 Remember to re-start VS Code once done (this won't be necessary in a future release).  
+
+**Cause: VS Code was not launched from the active virtual environment**  
+The path to the custom modules is set when a virtual environment is activated.  
+Solution: Launch VS Code from a Terminal/Command window with the correct virtual environment activated  
+```
+(venv) ter@minal:~$ code .
+```
