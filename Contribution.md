@@ -1,5 +1,6 @@
 ##Contribution
 * Please feel free to fork and submit pull requests
+* Feature requests can be added [here](https://github.com/DonJayamanne/pythonVSCode/issues/183)
 
 ## Prerequisites
 1. Node.js
@@ -24,7 +25,12 @@ To test the changes you launch a development version of VS Code on the workspace
 Use the "Launch Extension" launch option.
 
 ###Unit Tests
-Run the Unit Tests via the "Launch Test" launch option.
+Run the Unit Tests via the "Launch Test" launch option.   
+Currently unit tests only run on [Travis](https://travis-ci.org/DonJayamanne/pythonVSCode)
+
+_Requirements_   
+1. Ensure you have disabled breaking into 'Uncaught Exceptions' when running the Unit Tests   
+2. For the linters and formatters tests to pass successfully, you will need to have those corresponding Python libraries installed locally   
 
 ##Debugging the extension
 ###Standard Debugging
