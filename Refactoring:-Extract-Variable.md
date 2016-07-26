@@ -29,10 +29,10 @@ There are a two options to invoke the extract variable command, they are as foll
 - The selected expression(s) will be extracted into a variable with a random name prefixed 'newvariable'
 - Next provide a new name for this variable
 
-** Launching the Quick Fix command from the Command Palette**  
+**Launching the Quick Fix command from the Command Palette**  
 ![Sample using Quick Fix Command](https://raw.githubusercontent.com/DonJayamanne/pythonVSCode/master/images/refactorExtractVarQuickFix.gif)
    
-** Launching the Quick Fix command using the keyboard shortcut**    
+**Launching the Quick Fix command using the keyboard shortcut**    
 ![Sample using Quick Fix Short Cut](https://raw.githubusercontent.com/DonJayamanne/pythonVSCode/master/images/refactorExtractVar.gif)
   
 
