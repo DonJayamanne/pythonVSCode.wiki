@@ -1,14 +1,10 @@
 #Refactoring
 
-###Extract Variable
 Extract refactorings are performed for the various expressions and blocks of code, including strings.
-Currently Extract refactoring on substrings is not supported.
-
-**Complete Expressions**
+Currently Extract refactoring on substrings is not supported.  
 Refactoring is limited to complete expressions and blocks of code.
 
-###Extract All 
-The current release will extract all occurranes (within the current scope) of the selected expression and replace with a variable.
+The current release will extract all occurenes (within the current scope) of the selected expression and replace with a variable.
 
 ##How to invoke the Extract Variable command?
 There are a two options to invoke the extract variable command, they are as follows:
@@ -38,5 +34,5 @@ There are a two options to invoke the extract variable command, they are as foll
 
 ###Option 3 (Keyboard Shortcut)
 - Setup a [custom keyboard](https://code.visualstudio.com/docs/customization/keybindings#_customizing-shortcuts) short cut for the command **'python.refactorExtractVariable'**
-- Select the text on the editor 
+- Select the text (expression) to be extracted into a variable in the editor
 - Invoke the above command using the designated keyboard shortcut
