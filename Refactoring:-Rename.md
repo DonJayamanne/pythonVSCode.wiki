@@ -1,5 +1,3 @@
-#Refactoring
-
 Renaming works across files as well.
 
 ##How to invoke the Rename command?
