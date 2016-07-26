@@ -1,5 +1,3 @@
-#Refactoring
-
 Extract refactorings are performed for the various expressions and blocks of code, including strings.
 Currently Extract refactoring on substrings is not supported.  
 Refactoring is limited to complete expressions and blocks of code.
