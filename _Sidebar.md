@@ -9,6 +9,8 @@
     + [yapf](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting#yapf)
     + [autopep8](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting#autopep8)
 * [Refactoring](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring)
+    + [Renaming](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring.Renaming)
+    + [Sotring Imports](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring.SortingImports)
     + [Extract Variables](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring#extractVars)
     + [Extract Method](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring#extractMethods)
 * [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
