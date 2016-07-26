@@ -20,7 +20,7 @@ There are a two options to invoke the extract variable command, they are as foll
 - The selected expression(s) will be extracted into a variable with a random name prefixed 'newvariable'
 - Next provide a new name for this variable
 
-![Sample](https://raw.githubusercontent.com/DonJayamanne/pythonVSCode/master/images/rename.gif)
+![Sample](https://raw.githubusercontent.com/DonJayamanne/pythonVSCode/master/images/refactorExtractVarCmd.gif)
 
 ###Option 2 ([Quick Fix](https://code.visualstudio.com/docs/languages/csharp#_quick-fixes-suggestions))
 - Select the text (expression) to be extracted into a variable
@@ -28,6 +28,8 @@ There are a two options to invoke the extract variable command, they are as foll
 - Select the 'Extract Variable' command from the menu
 - The selected expression(s) will be extracted into a variable with a random name prefixed 'newvariable'
 - Next provide a new name for this variable
+
+![Sample](https://raw.githubusercontent.com/DonJayamanne/pythonVSCode/master/images/refactorExtractVar.gif)
 
 ###Option 3 (Keyboard Shortcut)
 - Setup a [custom keyboard](https://code.visualstudio.com/docs/customization/keybindings#_customizing-shortcuts) short cut for the command **'python.refactorExtractVariable'**
