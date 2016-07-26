@@ -10,7 +10,7 @@
     + [autopep8](https://github.com/DonJayamanne/pythonVSCode/wiki/Formatting#autopep8)
 * [Refactoring](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring)
     + [Renaming](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Rename)
-    + [Sotring Imports](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Sort-Imports)
+    + [Sorting Imports](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Sort-Imports)
     + [Extract Variables](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Extract-Variable)
     + [Extract Method](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Extract-Method)
 * [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
