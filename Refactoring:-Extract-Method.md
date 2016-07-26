@@ -1,5 +1,3 @@
-#Refactoring
-
 Extract refactorings are performed for the various expressions and blocks of code.  
 The current release will extract all similar occurrences (within the current scope) of the selected expression and replace with a method call.
 
