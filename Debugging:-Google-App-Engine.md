@@ -13,7 +13,11 @@ We launch Google App Engine with the necessary arguments by creating a task for 
 You could optionally launch Google App engine with these arguments from a terminal (command line) window as well.  
 Once the debug server has started, we simply attach to this debug server.
 
-###Steps as follows:
+###How to debug Google App Engine
+![Google App Engine Debugging](https://raw.githubusercontent.com/DonJayamanne/pythonVSCode/master/images/debugGAE.gif)
+  
+
+###Detailed steps as follows:
 - **Step 1:** Open the application directory in VS Code 
 - **Step 2:** Download the [ptvsd](https://pypi.python.org/pypi/ptvsd) library and extract the pdvsd directory into your working directory.  
 You should have a sub directory named 'ptvsd' under your working directory.     
