@@ -13,6 +13,8 @@ Ensure to specify the fully qualified name of the python executable (Mac and Lin
 There are two approaches to to getting this extension working in a particular Virtual Environment.
 
 ### Option 1<a name="option2v"></a>: Ensure the path to the python interpreter is set in python.pythonPath as defined previously.
+
+**Note: Please remember to configure the pythonPath in launch.json as well.**  
 ```json
 {
     "python.pythonPath": "/home/xxx/dev/ala/venv/bin/python"
