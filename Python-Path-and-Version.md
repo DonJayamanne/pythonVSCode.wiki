@@ -14,7 +14,7 @@ There are two approaches to to getting this extension working in a particular Vi
 
 ### Option 1<a name="option2v"></a>: Ensure the path to the python interpreter is set in python.pythonPath as defined previously.
 
-**Note: Please remember to configure the pythonPath in launch.json as well.**  
+**Note: Do remember to configure the pythonPath in launch.json as well.**  
 ```json
 {
     "python.pythonPath": "/home/xxx/dev/ala/venv/bin/python"
