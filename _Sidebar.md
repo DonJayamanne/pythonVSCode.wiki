@@ -14,7 +14,7 @@
     + [Extract Variables](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Extract-Variable)
     + [Extract Method](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Extract-Method)
 * [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
-    + [Debugging Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debuggin:-GAE)
+    + [Debugging Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-GAE)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
