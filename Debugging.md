@@ -13,7 +13,7 @@ The following debugging capabilities are supported:
 * Break points
 * Conditional break points
 * Pausing (breaking into) running programs
-
+* Custom startup directory
 ###How to?
 - **[Debugging Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Google-App-Engine)**
 - Remote Debugging
@@ -29,6 +29,7 @@ Debugging a standard python application is possible by adding the standard confi
     "stopOnEntry": true,
     "externalConsole":false,
     "program": "${file}",
+    "cwd": "${workspaceRoot}",
     "debugOptions": [
         "WaitOnAbnormalExit",
         "WaitOnNormalExit",
@@ -63,6 +64,10 @@ The default value of this setting is **true**.
 This setting is turned off by default.   
 Turning this setting on (initializing it to **true**) will result in the display of the console/terminal window.   
 This allows for capturing of input from the console/terminal window applications, which isn't possible in the standard VSCode debugger.
+
+####cwd
+This directory can be used to control (specify) the current directory of the python program being debugged.
+This defaults to the workspace root (project directory).
 
 ####debugOptions
 The setting "RedirectOutput", will cause the debugger to print all output from the program into the VSCode debugger output window.   
