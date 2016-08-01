@@ -16,7 +16,7 @@ Welcome to the Python for Visual Studio wiki!
     + [Extract Variables](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Extract-Variable)
     + [Extract Method](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Extract-Method)
 * [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
-    + [https://github.com/DonJayamanne/pythonVSCode/wiki/Capture-User-Input-via-input()-or-raw_input())
+    + [Capture User Input](https://github.com/DonJayamanne/pythonVSCode/wiki/Capture-User-Input-via-input()-or-raw_input())
     + [Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Google-App-Engine)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
