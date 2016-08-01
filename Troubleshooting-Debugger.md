@@ -27,3 +27,9 @@ Traceback (most recent call last):
 RuntimeError: release unlocked lock
 ```   
 Solution: Clear all expressions from the debugger Watch window and start debugging again.
+
+### 2. Unable to capture user input while debugging
+Capturing user input while debugging is only possible when using the **Python Console App** debug configuration.
+
+**Cause: Visual Studio Code Debug output window doesn't support capturing input from the user**   
+Solution: [Select the **Python Console App** debug configuration](https://github.com/DonJayamanne/pythonVSCode/wiki/Capture-User-Input-via-input-raw_input)
