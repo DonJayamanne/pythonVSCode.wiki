@@ -1,4 +1,4 @@
-Welcome to the pythonVSCode wiki!
+Welcome to the Python for Visual Studio wiki!
 
 * [Python Path and Version](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version)
 * [Autocomplete/Intellisense](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
