@@ -1,4 +1,3 @@
-# Welcome
 Welcome to the wiki for the Visual Studio Code (VSCode) extension "Python".
 
 * [Python Path and Version](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version)
