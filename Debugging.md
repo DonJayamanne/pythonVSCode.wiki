@@ -13,10 +13,9 @@ The following debugging capabilities are supported:
 * Break points
 * Conditional break points
 * Pausing (breaking into) running programs
-* Custom startup directory
-###How to?
-- **[Debugging Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Google-App-Engine)**
-- Remote Debugging
+* Custom startup directory  
+* **[Debugging Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Google-App-Engine)**  
+* Remote Debugging
    
 ###Debugging Options/Configuration
 Debugging a standard python application is possible by adding the standard configuration settings in the launch.json file as follows:     
