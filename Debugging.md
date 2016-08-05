@@ -24,7 +24,7 @@ Debugging a standard python application is possible by adding the standard confi
 {
     "name": "Python",
     "type": "python",
-    "pythonPath":"python", 
+    "pythonPath":"${config.python.pythonPath}", 
     "request": "launch",
     "stopOnEntry": true,
     "externalConsole":false,
@@ -46,11 +46,7 @@ Resulting in the debugging of the active file in the editor.
 
 ####pythonPath
 This setting points to the python interpreter to be used for debugging purposes.   
-The default value of this setting is "python", resulting in the use of the default python interpreter found in the current path.   
-If you wish to use a custom interpreter (custom version of Python), then you  can initialize this setting with the fully qualified path of the python exe as follows:
-```json
-"pythonPath":"c:/python351/python.exe"
-```
+The default value of this setting is "${config.python.pythonPath}", resulting in the use of the python interpreter configured in settings.json.   
 
 ####args
 Initialize this setting with the arguments to be passed to the python program.
