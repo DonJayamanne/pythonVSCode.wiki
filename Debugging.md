@@ -1,7 +1,6 @@
 #Debugging
 
 The extension supports debugging of a number of types of python applications.   
-At the moment of writing this documentation, debugging of Django application and remote debugging is not possible.   
 However these are in active development.
 
 The following debugging capabilities are supported:
@@ -14,6 +13,7 @@ The following debugging capabilities are supported:
 * Conditional break points
 * Pausing (breaking into) running programs
 * Custom startup directory  
+* Debugging Django applications  
 * **[Debugging Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Google-App-Engine)**  
 * Remote Debugging
    
