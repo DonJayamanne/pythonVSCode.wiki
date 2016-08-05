@@ -35,10 +35,11 @@ There are two approaches to to getting this extension working in a particular Vi
 ### Python Version used for debugging
 Details on configuration settings for debugging can be found here [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging).    
 
-Configuring the version of the python executable is identical to the previous steps.  
-**However** instead of configuring the path in the settings file, you will instead be configuring the path in the launch.json file.
+Configuring the version of the python executable is no longer necessary.  
+Provided the setting ```python.pythonPath``` in settings.json (see above) has been configured correctly, the debugger will use this same setting.
 
-Once again, this is optional. If you have launched the VS Code from within the activated virtual environment, then this isn't necessary.
+This is made possible by setting the value of the pythonPath setting to ```${config.python.pythonPath}```. I.e. the debugger merely references the pythonPath setting from the settings.json file.
+
 
 ```json
 {
@@ -47,7 +48,7 @@ Once again, this is optional. If you have launched the VS Code from within the a
     "request": "launch",
     "stopOnEntry": true,
     "program": "${file}",
-    "pythonPath": "c:/python27/python.exe",
+    "pythonPath": "${config.python.pythonPath}",
     "debugOptions": [
         "WaitOnAbnormalExit",
         "WaitOnNormalExit",
