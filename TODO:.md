@@ -1,0 +1,3 @@
+- Relative paths in configs (always prefix with ${workspaceRoot})
+- Support for env variables ($env.....)
+- Remote debugging
