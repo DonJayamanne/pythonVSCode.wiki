@@ -1,3 +1,6 @@
-- Relative paths in configs (always prefix with ${workspaceRoot})
-- Support for env variables ($env.....)
-- Remote debugging
+- Relative paths in configs (always prefix with ${workspaceRoot})  
+  & Troubleshooting  
+- Support for env variables ($env.....)  
+  & Troubleshooting  
+- Remote debugging  
+  & Troubleshooting  
