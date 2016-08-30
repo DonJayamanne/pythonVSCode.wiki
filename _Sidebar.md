@@ -1,4 +1,6 @@
 * [Python Path and Version](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version)
+    +  [Relative Path](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version#relative-paths-to-python-interpreter)
+    +  [Environment Variables](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version#environment-variables-when-configuring-python-interpreter)
 * [Autocomplete/Intellisense](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
     +  [Custom modules](https://github.com/DonJayamanne/pythonVSCode/wiki/Autocomplete-Intellisense)
 * [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Linting)
