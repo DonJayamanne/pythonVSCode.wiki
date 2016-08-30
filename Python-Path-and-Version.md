@@ -56,3 +56,22 @@ This is made possible by setting the value of the pythonPath setting to ```${con
     ]
 }
 ```
+
+## Relative Paths to Python Interpreter
+Unfortunately use of relative paths when configuring the interpreter in settings.json will not work with the debugger. Hence the solution is to provide the fully qualified path. 
+This could be achieved with the use of simple variables such as the following:   
+Where ```${workspaceRoot}``` resolves to the current work space (project) directory.  
+```json
+{
+    "python.pythonPath": "${workspaceRoot}/venv/bin/python"
+}
+```
+
+## Environment Variables when configuring Python Interpreter
+Similar to the use of ```${workspaceRoot}```, environment variables could be used in configuring the path to the python interpreter. 
+Where ```${env.PYTHONPATH}``` resolves to the value of the environment variable xyz.  
+```json
+{
+    "python.pythonPath": "${env.PYTHONPATH}/venv/bin/python"
+}
+```
