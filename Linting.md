@@ -13,7 +13,7 @@ However Mac/Linux paths are also supported.
 Note: You could enable all of the above linters if necessary. Or just one or two of them.   
 This can be achieved by enabling/disabling individual linters.
 
-### Linting as you type   
+### Lint as you type   
 Linting as you type can be enabled by turning on the 'auto save' feature in Visual Studio Code..  
 Follow the instructions [here to turn on auto save](https://code.visualstudio.com/docs/editor/codebasics#_save-auto-save).
 
