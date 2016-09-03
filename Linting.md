@@ -21,6 +21,10 @@ Enabling/disabling could be done by configuring the following property in either
 "python.linting.enabled": true
 ```
 
+**Linting as you type.**   
+Linting as you type can be enabled by turning on the 'auto save' feature in Visual Studio Code..  
+Follow the instructions [here to turn on auto save](https://code.visualstudio.com/docs/editor/codebasics#_save-auto-save).
+
 **The extension will run the linter when ever a file is saved.**   
 This can easily be turned off, once again either within the User or Workspace Settings files with the following configuration change:    
 ```json
