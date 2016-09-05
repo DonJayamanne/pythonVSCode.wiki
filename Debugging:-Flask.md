@@ -7,6 +7,10 @@ The following section uses the sample application outlined [here](http://blog.mi
 ```python
 #!flask/bin/python
 from app import app
+
+#Do not add debug=True
+#app.run(debug=True)
+
 app.run()
 ```
 - Debug the Flask application using the standard Python debug configuration (see below):  
