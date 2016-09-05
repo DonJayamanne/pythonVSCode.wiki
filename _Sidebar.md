@@ -21,6 +21,7 @@
     + [Remote Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Remote-Debuging)
     + [Debug nosetests](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-nosetests)
     + [Debug pytest](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-py.test)
+    + [Debug Flask](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Flask)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
