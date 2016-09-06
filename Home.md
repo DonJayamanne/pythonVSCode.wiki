@@ -21,7 +21,8 @@ Welcome to the Python for Visual Studio wiki!
     + [Remote Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Remote-Debuging)
     + [Debug nosetests](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-nosetests)
     + [Debug pytest](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-py.test)
-* [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
+    + [Debug Flask](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Flask)
+    + [Root Privileges (sudo)](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-:-Sudo-(root-* [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
     + [Virtual Environments](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Virtual-Environments)
