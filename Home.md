@@ -26,6 +26,7 @@ Welcome to the Python for Visual Studio wiki!
 * [Unit Tests](https://github.com/DonJayamanne/pythonVSCode/wiki/UnitTests)
     + [More Options](https://github.com/DonJayamanne/pythonVSCode/wiki/Unitest:-Advanced-Options) 
     + [unittest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/unitest-(Standard-Unit-testing)-Framework) 
+    + [pytest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/pytest-Framework)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
