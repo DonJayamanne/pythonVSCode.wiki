@@ -1,4 +1,4 @@
-This section outlines the details necessary to get you up and start with using the pythong (built in) unit testing framework with Visual Studio Code.
+This section outlines the details necessary to get you up and started with using the python unittest testing framework with Visual Studio Code.
 
 # Enable unittest framework   
 Assign the value ```true``` against the setting ```python.unitTest.unittestEnabled``` as outlined [here](https://github.com/DonJayamanne/pythonVSCode/wiki/UnitTests#select-and-enable-a-test-framework-1).  
