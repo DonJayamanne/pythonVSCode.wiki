@@ -23,7 +23,8 @@ UnitTests are turned off by default. Unit Testing of Python code is supported by
 Note: Use the value ```true``` to enable a particular unit test framework and ```false``` to disable.
 
 ## Discovering Unit Tests   
-Provided one of the unit test frameworks have been [enabled](#Select and Enable a Test Framework), the Visual Studio code will automatically discover unit tests as soon as you open a Python file. Or you could invoke this process manually by executing the command ```Python: Discover Unit Tests``` from the [command pallete](https://code.visualstudio.com/docs/editor/codebasics#_command-palette).
+Provided one of the unit test frameworks have been [enabled](#Select and Enable a Test Framework), the Visual Studio code will automatically discover unit tests as soon as you open a Python file. 
+You could optionally invoke this process manually by executing the command ```Python: Discover Unit Tests``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette).
 
 Once tests have been successfully discovered, a status bar item ```Run Tests``` should appear at the bottom.
 
