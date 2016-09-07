@@ -46,3 +46,7 @@ Tests can be run (executed) a number of ways.
 ### For further (advanced) options and details on running tests, go [here].
 
 ![Discover Tests](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/tests/options.png?raw=true)
+
+## [More Options](https://github.com/DonJayamanne/pythonVSCode/wiki/Unitest:-Advanced-Options)
+
+## [unittest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/unitest-(Standard-Unit-testing)-Framework)
