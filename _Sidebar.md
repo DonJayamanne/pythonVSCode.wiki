@@ -23,6 +23,7 @@
     + [Debug pytest](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-py.test)
     + [Debug Flask](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Flask)
     + [Root Privileges (sudo)](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-:-Sudo-(root-privileges))
+* [Unit Tests](https://github.com/DonJayamanne/pythonVSCode/wiki/UnitTests)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
