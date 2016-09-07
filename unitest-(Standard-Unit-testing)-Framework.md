@@ -14,8 +14,11 @@ This can be configured as follows:
     "python.unitTest.unittestArgs": [
         "-p *_test.py"
     ],
-```
-Note: The above is merely an example that picks all files ending with ```_test.p``` to be treated as test files.
+```  
+Note: 
+- The above is merely an example that picks all files ending with ```_test.p``` to be treated as test files. 
+- Further details and values of this config item can be found [here](https://docs.python.org/2/library/unittest.html#cmdoption-unittest-discover-p).  
+
 
 ### Verbosity
 The default verbosity is 'v'.
@@ -44,7 +47,10 @@ This can be configured as follows:
         "-v",
         "-s ./tests"
     ],
-```
+```  
+Note: 
+- Further details and values of this config item can be found [here](https://docs.python.org/2/library/unittest.html#cmdoption-unittest-discover-s).  
+
 
 ### Fail Fast
 Use this option to stop the test run on the first error or failure.  
@@ -58,3 +64,5 @@ This can be configured as follows:
         "-f"
     ],
 ```
+Note: 
+- Further details and values of this config item can be found [here](https://docs.python.org/2/library/unittest.html#cmdoption-unittest-f).  
