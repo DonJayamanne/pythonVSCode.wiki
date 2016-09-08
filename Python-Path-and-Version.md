@@ -1,5 +1,10 @@
-# Python Path and Version
-
+# [Selecting an interpreter](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous#select-an-interpreter)
+Configuring the extension to use a particular interpreter is now easy, thanks to the contribution from [James Booth](https://github.com/jabooth). 
+All you now need to do is make use of the command [```Select Workspace Interpreter```](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous#select-an-interpreter) from the command palette and select an interpreter from the list. 
+If the interpreter you are looking for isn't listed here, then please proceed to the next section and enter it manually. 
+ 
+# Manual Configuration
+ 
 ### Python Version used for Intellisense, Autocomplete, Linting, Formatting, etc
 The same python interpreter is used for intellisense, autocomplete, linting, formatting, etc. (everything other than debugging). The standard interpreter used is the first "python" interpreter encountered in the current path.
 
