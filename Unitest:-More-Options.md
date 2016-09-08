@@ -5,18 +5,15 @@ For details on manually discovering Unit Tests. go [here](https://github.com/Don
 For details on how and where errors are displayed, go [here](https://github.com/DonJayamanne/pythonVSCode/wiki/UnitTests#errors). 
 
 ## Running All Tests
-- Provided Tests have been discovered, you can run them by selecting the ```Run All Tests``` option from the quick pick
-- To get this Quick Pick list, you either:
-  + Click the ```Run Tests``` Status Bar item  
-  + Select the command ```Python: View Test UI``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette)  
-- Or you could simply select command ```Python: Run Unit Tests``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette)  
+- Click the Status Bar item and select the ```Run All Unit Tests``` option
+- Or select the command ```Python: Run All Unit Test``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette)  
 
 ![Python Commands](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/commands.png?raw=true)
 ![Test Options](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/tests/options.png?raw=true)
 
 ## Running Failed Tests
-- Open the ```Python: Test UI``` by clicking on the Test Status bar or selecting the command ```Python: View Test UI``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette)  
-- Next select the option ```Run Failed Tests``` 
+- Click the Status Bar item and select the ```Run Failed Unit Tests``` option
+- Or select the command ```Python: Run Failed Unit Test``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette)  
 
 ![Test Options](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/tests/runFailed.png?raw=true)
 
@@ -34,7 +31,8 @@ Select the file in the explorer and select the ```Run Unit Tests``` context menu
 
 ## Test a specific function/method
 ### **Option 1:**  
-- Open the ```Python: Test UI``` by clicking on the Test Status bar or selecting the command ```Python: View Test UI``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette)  
+- Click the Status Bar item and select the ```Run Unit Test Method ...``` option
+   + Or select the command ```Python: Run Unit Test Method ...``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette)  
 - Type into the textbox to find the test function/method that needs to be tested  
 - Once found, select it and press the ```return/enter``` key  
 
