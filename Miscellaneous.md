@@ -13,4 +13,8 @@ This now frees you from having to manually open the ```settings.json``` file and
 - Upon selecting the above command a list of discovered interpreters will be displayed in a ```quick pick``` list     
 - Selecting an interpreter from this list will update the ```settings.json``` file automatically.    
 
+### Interpreter is not listed
+If the interpreter you are looking for is not listed here, then please enter is manually using the instructions found [here](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version/_edit#manual-configuration). 
+
+
 
