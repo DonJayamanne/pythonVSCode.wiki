@@ -1,6 +1,3 @@
-## Discovering Unit Tests   
-For details on manually discovering Unit Tests. go [here](https://github.com/DonJayamanne/pythonVSCode/wiki/UnitTests#discovering-unit-tests). 
-
 ## Troubleshooting (Errors)
 For details on how and where errors are displayed, go [here](https://github.com/DonJayamanne/pythonVSCode/wiki/UnitTests#errors). 
 
