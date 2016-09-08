@@ -16,5 +16,6 @@ This now frees you from having to manually open the ```settings.json``` file and
 ### Interpreter is not listed
 If the interpreter you are looking for is not listed here, then please enter is manually using the instructions found [here](https://github.com/DonJayamanne/pythonVSCode/wiki/Python-Path-and-Version/_edit#manual-configuration). 
 
-
+![Select Interpreter](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/misc/commands.png?raw=true)
+![Select Interpreter](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/misc/interpreters.png?raw=true)
 
