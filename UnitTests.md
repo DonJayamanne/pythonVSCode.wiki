@@ -22,21 +22,6 @@ UnitTests are turned off by default. Unit Testing of Python code is supported by
 ``` 
 Note: Use the value ```true``` to enable a particular unit test framework and ```false``` to disable.
 
-## Discovering Unit Tests   
-Provided one of the unit test frameworks have been [enabled](#Select and Enable a Test Framework), the Visual Studio code will automatically discover unit tests as soon as you open a Python file. 
-You could optionally invoke this process manually by executing the command ```Python: Discover Unit Tests``` from the [command palette](https://code.visualstudio.com/docs/editor/codebasics#_command-palette).
-
-Once tests have been successfully discovered, a status bar item ```Run Tests``` should appear at the bottom.
-
-### Manually discovering the Unit Tests
-![Discover Tests](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/tests/discoverTest.png?raw=true)
-
-## Troubleshooting (Errors)
-- Errors encountered whilst running or discovering tests will be displayed in the ```Python Test Log``` output panels
-- The ```Python Test Log``` output panel will be displayed along with other [output panels](https://code.visualstudio.com/docs/editor/tasks#_output-window-behavior)
-
-![Discover Tests](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/tests/errors.png?raw=true)
-
 ## Running Tests
 Tests can be run (executed) a number of ways. 
 1. Click the ```Run Tests``` statusbar button and select any one of the options such as ```Run All Tests``` in the subsequent list of options displayed.   
@@ -50,3 +35,5 @@ Tests can be run (executed) a number of ways.
 ## [More Options](https://github.com/DonJayamanne/pythonVSCode/wiki/Unitest:-Advanced-Options)
 
 ## [unittest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/unitest-(Standard-Unit-testing)-Framework)
+## [pytest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/pytest-Framework)
+## [nose Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/nose-Framework)
