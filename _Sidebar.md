@@ -28,6 +28,9 @@
     + [unittest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/unitest-(Standard-Unit-testing)-Framework)
     + [pytest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/pytest-Framework)
     + [nose Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/nose-Framework)
+* [Miscellaneous](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous)
+    + [Select Interpreter](https://github.com/DonJayamanne/pythonVSCode/wiki/Select-Interpreter)
+    + [Execute In Terminal](https://github.com/DonJayamanne/pythonVSCode/wiki/Execute-In-Terminal)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
