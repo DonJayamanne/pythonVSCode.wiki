@@ -21,7 +21,8 @@ Command line options for the pytest can be passed by adding the necessary option
 - Add the options as individual items as shown below: 
 ```json
     "python.unitTest.pyTestArgs": [
-        "--exitfirst"
+        "--exitfirst",
+        "--verbose"
     ],
 ```  
 Note: 
