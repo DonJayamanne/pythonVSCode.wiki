@@ -29,7 +29,7 @@ Debugging a standard python application is possible by adding the standard confi
     "pythonPath":"${config.python.pythonPath}", 
     "request": "launch",
     "stopOnEntry": true,
-    "externalConsole":false,
+    "console": "none",
     "program": "${file}",
     "cwd": "${workspaceRoot}",
     "debugOptions": [
@@ -58,10 +58,13 @@ The setting ```"stopOnEntry":true``` will cause the debugger to break at the fir
 If this is not desired, then change the value from **true** to **false**.
 The default value of this setting is **true**.
 
-####externalConsole
-This setting is turned off by default.   
-Turning this setting on (initializing it to **true**) will result in the display of the console/terminal window.   
-This allows for capturing of input from the console/terminal window applications, which isn't possible in the standard VSCode debugger.
+####console
+This setting controls the display of a terminal (console window) for debugging. By default this is turned off (with a value of ```"none"```). 
+If a terminal (console window) is to be displayed whilst debugging, then use one of the following settings: 
+- ```"console": "integratedTerminal"```: The integrated terminal will be used  
+- ```"console": "externalTerminal"```: An external terminal will be used  
+
+For further details on debugging terminal (console) apps, go [here](https://github.com/DonJayamanne/pythonVSCode/wiki/Terminal-Console-Apps). 
 
 ####cwd
 This directory can be used to control (specify) the current directory of the python program being debugged.
