@@ -30,7 +30,7 @@
     + [nose Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/nose-Framework)
 * [Miscellaneous](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous)
     + [Select Interpreter](https://github.com/DonJayamanne/pythonVSCode/wiki/Select-Interpreter)
-    + [Execute In Terminal](https://github.com/DonJayamanne/pythonVSCode/wiki/Execute-In-Terminal)
+    + [Execute In Terminal](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous#execute-in-python-terminal)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
