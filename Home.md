@@ -17,6 +17,7 @@ Welcome to the Python for Visual Studio wiki!
     + [Extract Method](https://github.com/DonJayamanne/pythonVSCode/wiki/Refactoring:-Extract-Method)
 * [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
     + [Capture User Input](https://github.com/DonJayamanne/pythonVSCode/wiki/Capture-User-Input-via-input()-or-raw_input())
+    + [Terminal/Console Apps](https://github.com/DonJayamanne/pythonVSCode/wiki/Terminal-Console-Apps)
     + [Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Google-App-Engine)
     + [Remote Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Remote-Debuging)
     + [Debug nosetests](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-nosetests)
