@@ -28,6 +28,9 @@ Welcome to the Python for Visual Studio wiki!
     + [unittest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/unitest-(Standard-Unit-testing)-Framework) 
     + [pytest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/pytest-Framework)
     + [nose Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/nose-Framework)
+* [Miscellaneous](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous)
+    + [Select Interpreter](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous#select-an-interpreter)
+    + [Execute In Terminal](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous#execute-in-python-terminal)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
