@@ -19,3 +19,12 @@ If the interpreter you are looking for is not listed here, then please enter is 
 ![Select Interpreter](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/misc/commands.png?raw=true)
 ![Select Interpreter](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/misc/interpreters.png?raw=true)
 
+# Execute in Python Terminal
+The extension now exposes a command that allows you to:
+- Execute the currently opened file in a python terminal window
+- Execute a file from the explorer in a python terminal window
+- And finally to send the selected text in the current editor to a python terminal window
+
+![Run from Explorer](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/misc/runFileExplorer.png?raw=true)
+![Run from Editor](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/misc/runFile.png?raw=true)
+![Run Selection](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/misc/runSelection.png?raw=true)
