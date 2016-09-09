@@ -15,6 +15,7 @@ The following debugging capabilities are supported:
 * Custom startup directory  
 * Debugging Django applications  
 * **[Debugging Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Google-App-Engine)**  
+* [Terminal/Console Apps](https://github.com/DonJayamanne/pythonVSCode/wiki/Terminal-Console-Apps)
 * [Remote Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Remote-Debuging)
 * [Debugging nosetests](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-nosetests) 
 * [Debugging pytest](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-py.test) 
