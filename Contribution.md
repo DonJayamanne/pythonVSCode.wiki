@@ -39,4 +39,4 @@ From there use the "Launch Extension" launch option.
 
 ###Debugging the Python Extension Debugger
 The easiest way to debug the Python Debugger (in my opinion) is to clone this git repo directory into [your](https://code.visualstudio.com/docs/extensions/install-extension#_your-extensions-folder) extensions directory.   
-From there use the "Attach to python debug server" launch option.
+From there use the ```Launch Extension as debugserver``` launch option.
