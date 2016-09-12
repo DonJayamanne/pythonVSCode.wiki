@@ -18,6 +18,7 @@ Welcome to the Python for Visual Studio wiki!
 * [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging)
     + [Capture User Input](https://github.com/DonJayamanne/pythonVSCode/wiki/Capture-User-Input-via-input()-or-raw_input())
     + [Terminal/Console Apps](https://github.com/DonJayamanne/pythonVSCode/wiki/Terminal-Console-Apps)
+    + [Debug Library Functions](https://github.com/DonJayamanne/pythonVSCode/wiki/Debug-Library-Functions)
     + [Google App Engine](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Google-App-Engine)
     + [Remote Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Remote-Debuging)
     + [Debug nosetests](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-nosetests)
