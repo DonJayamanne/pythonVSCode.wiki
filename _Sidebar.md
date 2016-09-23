@@ -41,3 +41,4 @@
     + [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Linting)
     + [Formatting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Formatting)
     + Others
+* [Roadmap](https://github.com/DonJayamanne/pythonVSCode/wiki/Roadmap)
