@@ -3,3 +3,4 @@ It is possible send Python code to a Jupyter (IPython) kernel directly from with
 ## Getting Started
 Before using Jupyter (IPython), you will need to ensure the [prerequisites](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-(IPython)-Prerequisites) are installed and setup.
 
+### Running Cells
