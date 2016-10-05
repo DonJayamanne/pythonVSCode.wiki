@@ -30,28 +30,28 @@ This can easily be turned off, once again either within the User or Workspace Se
 ```json
 "python.linting.lintOnSave": false
 ```
-###Maximum number of messages
+###Maximum number of messages  
 The default maximum number of messages displayed in Visual Studio Code is limited to 100.   
 If this is to be altered, then change the following configuration settings either in the User or Workspace settings file:   
 ```json
 "python.linting.maxNumberOfProblems": 50
 ```
 
-###Pylint
+###Pylint  
 As mentioned previously, this is the default linter used by the extension.    
 
-**Installing Pylint**
+**Installing Pylint**  
 For this to work properly ensure pylint is installed locally.    
 You can easily install pylint as follows:    
 ```pip install pylint```
 
-**Enabling/Disabling pylint**
+**Enabling/Disabling pylint**  
 If the pylint linter is not to be used by the extension, then disable it as follows either in the User or Workspace settings file:    
 ```json
 "python.linting.pylintEnabled": false
 ```
 
-**Custom Path**
+**Custom Path**  
 This is generally unnecessary. As the Extension will resolve the path to the formatter based on Python executable being used or configured in python.pythonPath of settings.json. If this cannot be found, then the formatter will be resolved based on the current environment Path settings.
 
 If this is not the case or you wish to use another version of pylint, all you need to do is configure the path as follows either in the User or Workspace settings file:    
