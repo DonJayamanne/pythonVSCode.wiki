@@ -5,7 +5,7 @@ Assign the value ```true``` against the setting ```python.unitTest.unittestEnabl
 Ensure all other test frameworks have been disabled (i.e. have the value ```false```). 
 
 # Configuration Options
-### Test Discovery Pattern
+### <a id="Test-Discovery-Pattern"></a>Test Discovery Pattern
 The default pattern used to match test files is ```test*.py```. 
 This can be configured as follows:  
 - Open the user or workspace settings (settings.json) 
@@ -37,7 +37,7 @@ This can be configured as follows:
 ```
 
 
-### Start Directory
+### <a id="Start-Directory"></a>Start Directory
 This is the directory to start the test discovery (defaults to the project/workspace root directory).  
 This can be configured as follows:  
 - Open the user or workspace settings (settings.json) 
@@ -66,3 +66,25 @@ This can be configured as follows:
 ```
 Note: 
 - Further details and values of this config item can be found [here](https://docs.python.org/2/library/unittest.html#cmdoption-unittest-f).  
+
+### Test Discovery 
+Both the [Start Directory](#Start-Directory) and [Test Discovery Pattern](#Test-Discovery-Pattern) play a role in the discovery of unit tests.  
+Sometimes unit tests placed in sub-directories will not get discovered. This is mainly because of the fact that such test files are not importable. For instance, the tests in the db sub-directory will not get discovered, untill and unelsss an ```__init__.py``` file is placed in that directory. 
+
+Hence, the solution is simple:
+- Place a ```__init__.py``` file in each directory containing the unittests if they are to be discovered.
+```
+├── LICENSE
+├── models
+│   └── __init__.py
+├── README.md
+├── requirements.txt
+├── tc.py
+├── tests
+│   ├── db
+│   │   ├── __init__.py       # NEW
+│   │   └── test_employee.py
+│   ├── __init__.py           # NEW
+│   └── test_tc.py
+└── todo.txt
+```
