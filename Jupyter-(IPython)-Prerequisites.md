@@ -5,11 +5,8 @@
     + ```pip install jupyter```
 
 ### Windows
-- [ZeroMQ](http://zeromq.org/docs:windows-installations)
-- Python (tread on your own or install Anaconda)
-- Jupyter notebook (needs to be installed and on your current PATH) 
-    + [Anaconda](https://www.continuum.io/downloads)
-    + ```pip install jupyter```
+- Unfortunately Windows is not yet supported. 
+- A release is planned for late October that would rectify this.
 
 ### Linux
 - For Debian/Ubuntu based variants, you'll need libzmq3-dev (preferred) or alternatively libzmq-dev.
