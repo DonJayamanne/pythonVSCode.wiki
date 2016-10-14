@@ -24,9 +24,9 @@ Note: Use the value ```true``` to enable a particular unit test framework and ``
 
 ## Running Tests
 Tests can be run (executed) a number of ways. 
-1. Click the ```Run Tests``` statusbar button and select any one of the options such as ```Run All Tests``` in the subsequent list of options displayed.   
-2. Select a file from the explorer and from the context menu select ```Run Unit Tests```  
-3. Open a test file and click the ```Test``` code lens.  
+- Click the ```Run Tests``` statusbar button and select any one of the options such as ```Run All Tests``` in the subsequent list of options displayed.   
+- Select a file from the explorer and from the context menu select ```Run Unit Tests```  
+- Open a test file and click the ```Test``` code lens.  
 
 ### For further (advanced) options and details on running tests, go [here].
 
