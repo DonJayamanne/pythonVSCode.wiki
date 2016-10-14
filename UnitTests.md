@@ -32,7 +32,7 @@ Tests can be run (executed) a number of ways.
 
 ![Discover Tests](https://github.com/DonJayamanne/pythonVSCode/blob/master/images/tests/options.png?raw=true)
 
-## [More Options](https://github.com/DonJayamanne/pythonVSCode/wiki/Unitest:-Advanced-Options)
+## [More Options](https://github.com/DonJayamanne/pythonVSCode/wiki/Unitest:-More-Options)
 
 ## [unittest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/unitest-(Standard-Unit-testing)-Framework)
 ## [pytest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/pytest-Framework)
