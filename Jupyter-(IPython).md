@@ -9,6 +9,7 @@ You can now run Python code directly in a Jupyter (IPython) kernel.
 - Viewing output within Visual Studio Code (Images, Html, Graphs, Latex, SVG, and more)
 
 ### Getting Started
+#### [Additional Information](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter:-Getting-Started)
 - Before using Jupyter (IPython), you will need to ensure the [prerequisites](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-(IPython)-Prerequisites) are installed and setup.
 - Once you have the necessary prerequisites installed and setup, you are ready to evaluate code in a Jupyter kernel from within Visual Studio Code. 
 - For instance you can select a line or a block of code and evaluate it in a kernel and view the results
@@ -28,6 +29,7 @@ You can now run Python code directly in a Jupyter (IPython) kernel.
 - Results are displayed within Visual Studio Code (with support for various interactive graphs)
 
 ### Configuration
+#### [Additional Information](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-Configuration)
 At the moment, the following configuration options are supported.
 More details on setting up the following configuration settings can be found [here](/docs/jupyter_configuration/).
 - Defining the default kernel 
@@ -35,4 +37,5 @@ More details on setting up the following configuration settings can be found [he
     + The default startup code is ```%matplotlib inline```
 - Controlling whether results are appended to existing results or not.
 
+### [Examples](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-Examples)
 
