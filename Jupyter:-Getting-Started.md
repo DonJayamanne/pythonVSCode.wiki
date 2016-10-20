@@ -45,7 +45,7 @@ Note:
 
 ![Run cell](https://raw.githubusercontent.com/DonJayamanne/pythonVSCodeDocs/master/images/jupyter/runCell.gif)
 
-### <a id="Defining-a-cell"></a>Defining a cell
+### <a name="Defining-a-cell"></a>Defining a cell
 A “code cell” is a concept similar to MATLAB’s “cell” (except that there is no “cell mode” in Visual Studio Code, at least not yet), i.e. a block of lines to be executed at once in the current interpreter (Python or IPython). Every script may be divided in as many cells as needed.
 
 Cells are separated by lines starting with:
