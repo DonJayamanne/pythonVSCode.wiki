@@ -32,7 +32,7 @@ the results will either be appended to the existing result set or cleared and th
 
 ![Run selected code](https://raw.githubusercontent.com/DonJayamanne/pythonVSCodeDocs/master/images/jupyter/codeSelection.gif)
 
-### <a id="Running-a-cell-in-a-kernel"></a>Running a cell in a kernel
+### <a id="Running-a-cell-in-a-kernel" name="Running-a-cell-in-a-kernel"></a>Running a cell in a kernel
 - Open a python file
 - Identify the block of code to be defined as a cell
 - Add the text ```#%%``` in separate lines, both before and after the previously identified block of code
