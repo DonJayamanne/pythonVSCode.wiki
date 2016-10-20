@@ -29,9 +29,8 @@ You can now run Python code directly in a Jupyter (IPython) kernel.
 - Results are displayed within Visual Studio Code (with support for various interactive graphs)
 
 ### Configuration
-#### [Additional Information](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-Configuration)
 At the moment, the following configuration options are supported.
-More details on setting up the following configuration settings can be found [here](/docs/jupyter_configuration/).
+More details on setting up the following configuration settings can be found [here](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-Configuration).
 - Defining the default kernel 
 - Defining startup code for the jupyter kernel
     + The default startup code is ```%matplotlib inline```
