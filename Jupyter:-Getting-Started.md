@@ -1,5 +1,5 @@
 ### Prerequisites
-Before using Jupyter (IPython), you will need to ensure the [prerequisites](/docs/jupyter_prerequisites/) are installed and setup.
+Before using Jupyter (IPython), you will need to ensure the [prerequisites](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-(IPython)-Prerequisites) are installed and setup.
 
 - [Running a line of code in a kernel](#Running-a-line-of-code-in-a-kernel)
 - [Running selected code in a kernel](#Running-selected-code-in-a-kernel)
@@ -59,7 +59,7 @@ Cells are separated by lines starting with:
 - Select an option from the quick pick list to either restart, interrup, shutdown or select a differnt kernel
 
 Note:
-- You can always configure the default kernel in you settings.json file ([see here](/docs/jupyter_configuration/)).
+- You can always configure the default kernel in you settings.json file ([see here](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-Configuration)).
 
 ![Manage Kernel](https://raw.githubusercontent.com/DonJayamanne/pythonVSCodeDocs/master/images/jupyter/manageKernel.gif)
 
