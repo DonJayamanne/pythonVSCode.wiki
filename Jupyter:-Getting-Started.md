@@ -1,7 +1,7 @@
 ### Prerequisites
 Before using Jupyter (IPython), you will need to ensure the [prerequisites](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-(IPython)-Prerequisites) are installed and setup.
 
-- [Running a line of code in a kernel](#Running-a-line-of-code-in-a-kernel)
+- [Running a line of code in a kernel](#Running a line of code in a kernel)
 - [Running selected code in a kernel](#Running-selected-code-in-a-kernel)
 - [Running a cell in a kernel](#Running-a-cell-in-a-kernel)
 - [Defining a cell](#Defining-a-cell)
@@ -9,7 +9,7 @@ Before using Jupyter (IPython), you will need to ensure the [prerequisites](http
 - [Miscellaneous commands](#Miscellaneous-commands)
 - [Shortcuts](#Shortcuts)
 
-### <a id="Running-a-line-of-code-in-a-kernel"></a>Running a line of code in a kernel
+### Running a line of code in a kernel
 - Open a python file
 - Select a line or a block of code
 - From the [command palette](https://code.visualstudio.com/Docs/editor/codebasics#_command-palette) select the command ```Jupyter: Run seletion/line```
