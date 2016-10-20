@@ -8,7 +8,7 @@
 
 ![Examples](https://raw.githubusercontent.com/DonJayamanne/pythonVSCodeDocs/master/images/jupyter/examples.gif)
 
-### <a id="Standard-plot">Standard plot</a>
+### <a name="Standard-plot">Standard plot</a>
 - Paste the following code in a python file
 - Execute it (either selecting the code or using the ```Run cell``` code lens).
 - The result is a static graph displayed in the ```Results``` window
@@ -24,7 +24,7 @@ plt.plot(x, np.sin(x))
 plt.show() 
 ```
 
-### <a id="Interactive-Plot-using-D3js">Interactive Plot using D3js</a>
+### <a name="Interactive-Plot-using-D3js">Interactive Plot using D3js</a>
 - Paste the following code in a python file
 - Execute it (either selecting the code or using the ```Run cell``` code lens).
 - The result is an interactive displayed in the ```Results``` window
@@ -51,7 +51,7 @@ scatter = ax.scatter(np.random.normal(size=N),
 ax.set_title("D3 Scatter Plot", size=18);
 ```
 
-### <a id="Interactive-Plot-using-Bokeh">Interactive Plot using Bokeh</a>
+### <a name="Interactive-Plot-using-Bokeh">Interactive Plot using Bokeh</a>
 - Paste the following code in a python file
 - Execute it (either selecting the code or using the ```Run cell``` code lens).
 - The result is an interactive displayed in the ```Results``` window
@@ -79,7 +79,7 @@ p1.circle(x, 3*y, legend="3*sin(x)", color="green")
 show(p1)
 ```
 
-### <a id="LaTex">LaTex</a>
+### <a name="LaTex">LaTex</a>
 - Check here for more info on [LaTex](http://matplotlib.org/users/usetex.html)
 
 ```pytohn
@@ -97,7 +97,7 @@ E=m
 \\end{equation}''')
 ```
 
-### <a id="Inline-images">Inline images</a>
+### <a name="Inline-images">Inline images</a>
 
 ```python
 #%%
@@ -105,7 +105,7 @@ from IPython.display import Image
 Image('http://jakevdp.github.com/figures/xkcd_version.png')
 ```
 
-### <a id="IFrame">IFrame</a>
+### <a name="IFrame">IFrame</a>
 
 ```python
 #%%
@@ -113,7 +113,7 @@ from IPython.core.display import HTML
 HTML("<iframe src='http://www.ncdc.noaa.gov/oa/satellite/satelliteseye/cyclones/pfctstorm91/pfctstorm.html' width='750' height='600'></iframe>")
 ```
 
-### <a id="More-examples">More examples</a> 
+### <a name="More-examples">More examples</a> 
 - Interactive Matplotlib graphs using d3js ([mpld3](http://mpld3.github.io/examples/index.html)) 
 - Interactive [Bokeh graphs](http://bokeh.pydata.org/en/latest/docs/gallery.html) 
 - [LaTex](http://matplotlib.org/users/usetex.html)
