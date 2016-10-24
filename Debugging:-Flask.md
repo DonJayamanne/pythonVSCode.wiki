@@ -1,7 +1,7 @@
 Debugging Flask Applications is as simple as debugging any other Python Application.  
 
 ## Solution 1:  
-Originally documented by [KEATH MILLIGAN on 13 October 2016](http://keathmilligan.net/debugging-a-flask-0-11-app-in-visual-studio-code/)
+Originally documented by [KEATH MILLIGAN on 3 October 2016](http://keathmilligan.net/debugging-a-flask-0-11-app-in-visual-studio-code/)
 
 If you are using Flask 0.11.x, chances are you use the new “flask” command to launch your app. You could add a run script just for debugging, but that isn’t necessary. Here’s how you can debug your app without modifying your code:
 
@@ -12,12 +12,14 @@ First, be sure you have your [virtual environment](https://docs.python.org/3/lib
 ```
 
 In the .vscode directory, create a file named launch.json if it does not already exist. Change the “Flask” entry as follows:  
+
+### Linux/OS X
 ```json
 {
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Flask",
+            "name": "Flask (linux/osx)",
             "type": "python",
             "request": "launch",
             "stopOnEntry": false,
@@ -40,6 +42,49 @@ In the .vscode directory, create a file named launch.json if it does not already
     ]
 }
 ```
+
+### Windows:
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Flask",
+            "type": "python",
+            "request": "launch",
+            "stopOnEntry": false,
+            "pythonPath": "${config.python.pythonPath}",
+            "program": "${workspaceRoot}/run.py",
+            "env": {
+                "FLASK_APP": "${workspaceRoot}/app.py"
+            },
+            "args": [
+                "run",
+                "--no-debugger",
+                "--no-reload"
+            ],
+            "debugOptions": [
+                "WaitOnAbnormalExit",
+                "WaitOnNormalExit",
+                "RedirectOutput"
+            ]
+        }        
+    ]
+}
+```
+
+### Windows Note:
+Also on Windows, you will need to add a “run.py” launcher script to the root of your project. This script will use the Flask CLI module to launch your app so it will behave consistently with “flask run”:
+
+**run.py**:
+```python
+import sys
+import re
+from flask.cli import main
+sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+sys.exit(main())
+```
+
 
 - Unless you really need to debug app startup, set ```stopOnEntry``` to false so it won’t break in library code.  
 - Change program to the path to your “flask” command in the virtual environment. You can get this from the command line (with the virtual environment active) by typing “which flask” (Mac OSX/Linux/Unix) or “where flask” (Windows).  
