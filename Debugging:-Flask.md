@@ -1,6 +1,6 @@
 Debugging Flask Applications is as simple as debugging any other Python Application.  
 
-## Solution 1:  
+## Solution 1 (Flask 0.11.x):  
 Originally documented by [KEATH MILLIGAN on 3 October 2016](http://keathmilligan.net/debugging-a-flask-0-11-app-in-visual-studio-code/)
 
 If you are using Flask 0.11.x, chances are you use the new “flask” command to launch your app. You could add a run script just for debugging, but that isn’t necessary. Here’s how you can debug your app without modifying your code:
