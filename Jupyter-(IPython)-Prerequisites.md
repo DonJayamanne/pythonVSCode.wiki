@@ -16,4 +16,4 @@ Note: You need to install either Jupyter or IPython.
     ```pip install ipython```
 
 ### Getting started
-Once the Prerequisites have been installed and setup you might want to have a look at the [Getting Started](/docs/jupyter_getting-started/) section or the [Examples](/docs/jupyter_examples/) section.
+Once the Prerequisites have been installed and setup you might want to have a look at the [Getting Started](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter:-Getting-Started) section or the [Examples](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-Examples) section.
