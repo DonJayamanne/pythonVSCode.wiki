@@ -38,4 +38,4 @@ More details on setting up the following configuration settings can be found [he
 
 ### [Examples](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-Examples)
 
-### [Troublshooting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Jupyter)
+### [Troubleshooting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Jupyter)
