@@ -40,6 +40,7 @@
 * [Miscellaneous](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous)
     + [Select Interpreter](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous#select-an-interpreter)
     + [Execute In Terminal](https://github.com/DonJayamanne/pythonVSCode/wiki/Miscellaneous#execute-in-python-terminal)
+    + [Troubleshooting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Jupyter)
 * [Contribution](https://github.com/DonJayamanne/pythonVSCode/wiki/Contribution)
 * Troubleshooting
     + [Debugger](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Debugger)
