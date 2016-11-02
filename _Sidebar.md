@@ -47,5 +47,6 @@
     + [Intellisense and Code Completion](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Intellisense-Autocompletion)
     + [Linting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Linting)
     + [Formatting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Formatting)
+    + [Jupyter](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Jupyter)
     + Others
 * [Roadmap](https://donjayamanne.github.io/pythonVSCodeDocs/docs/roadmap/)
