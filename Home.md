@@ -27,6 +27,7 @@ Welcome to the Python for Visual Studio wiki!
     + [Debug Flask](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging:-Flask)
     + [Debug Django](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-Django)
     + [Root Privileges (sudo)](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-:-Sudo-(root-privileges))  
+    + [Debugging over SSH](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging-over-SSH)
 * [Unit Tests](https://github.com/DonJayamanne/pythonVSCode/wiki/UnitTests)
     + [More Options](https://github.com/DonJayamanne/pythonVSCode/wiki/Unitest:-More-Options)
     + [unittest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/unitest-(Standard-Unit-testing)-Framework) 
