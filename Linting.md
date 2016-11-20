@@ -74,7 +74,7 @@ These mappings can be altered either in the User or Workspace settings files as 
 **Custom Configuration**  
 You can customize the linter by providing a configuration file for pylint and placing it in the necessary location.   
 For instance you could place a pylintrc or .pylintrc file in the workspace folder.
-For further details please refer [Pylint Command Line Options](https://docs.pylint.org/run.html)
+For further details please refer [Pylint Command Line Options](https://pylint.readthedocs.io/en/latest/user_guide/run.html#command-line-options)
 
 **Pylint Plugins or custom arguments to PyLint**  
 Custom plugins such as pylint plugin for Django can be easily used by modifying the User or Workspace settings as follows:   
