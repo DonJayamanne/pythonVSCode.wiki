@@ -33,7 +33,7 @@ Welcome to the Python for Visual Studio wiki!
     + [unittest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/unitest-(Standard-Unit-testing)-Framework) 
     + [pytest Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/pytest-Framework)
     + [nose Framework](https://github.com/DonJayamanne/pythonVSCode/wiki/nose-Framework)
-* [PySpark](https://raw.githubusercontent.com/DonJayamanne/pythonVSCode/master/images/pyspark.gif)
+* [PySpark](https://github.com/DonJayamanne/pythonVSCode/wiki/PySpark)
 * [Jupyter/IPython](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-(IPython))
     + [Getting Started](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter:-Getting-Started)
     + [Prerequisites](https://github.com/DonJayamanne/pythonVSCode/wiki/Jupyter-(IPython)-Prerequisites)
