@@ -6,3 +6,6 @@ pytest.main()
 ```
 - Add a break point in you test method (the test method you wish to debug) 
 - Start debugging
+
+## Warning:
+Using ```pytest-cov``` in the pytest options will prevent the debugger from function correctly.
