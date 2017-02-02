@@ -76,7 +76,7 @@ You can customize the linter by providing a configuration file for pylint and pl
 For instance you could place a pylintrc or .pylintrc file in the workspace folder.
 For further details please refer [Pylint Command Line Options](https://pylint.readthedocs.io/en/latest/user_guide/run.html#command-line-options)
 
-** <a name="Disabling-ignoring-certain-messages"></a>Disabling (ignoring certain messages)**  
+<a name="Disabling-ignoring-certain-messages"></a>**Disabling (ignoring certain messages)**  
 - More information can be found here on [How do I disable a Pylint warning? @ StackOverflow](http://stackoverflow.com/questions/4341746/how-do-i-disable-a-pylint-warning)
 - Create a file named ```.pylintrc``` in your root directory  
 - Add the following contents:
