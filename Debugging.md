@@ -71,7 +71,25 @@ The default value of this setting is "${config.python.pythonPath}", resulting in
 
 ####args
 Initialize this setting with the arguments to be passed to the python program.
-
+```
+{
+    "name": "Python",
+    "type": "python",
+    "request": "launch",
+    "stopOnEntry": true,
+    "pythonPath": "config.python.pythonPath",
+    "args": [
+        
+    ],
+    "program": "file",
+    "cwd": "workspaceRoot",
+    "debugOptions": [
+        "WaitOnAbnormalExit",
+        "WaitOnNormalExit",
+        "RedirectOutput"
+    ]
+},
+```
 ####stopOnEntry
 The setting ```"stopOnEntry":true``` will cause the debugger to break at the first line of the python program being debugged.   
 If this is not desired, then change the value from **true** to **false**.
