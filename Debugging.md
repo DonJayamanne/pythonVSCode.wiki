@@ -105,7 +105,8 @@ For further details on debugging terminal (console) apps, go [here](https://gith
 
 ####cwd
 This directory can be used to control (specify) the current directory of the python program being debugged.
-This defaults to the workspace root (project directory).
+This defaults to the directory containing the file being debugged.  
+Set the value to "${workspaceRoot}" if required to use the workspace root (project directory) as the current directory.  
 
 ####debugOptions
 The setting "RedirectOutput", will cause the debugger to print all output from the program into the VSCode debugger output window.   
