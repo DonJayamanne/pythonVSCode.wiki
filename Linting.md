@@ -165,7 +165,7 @@ You can easily install mypy as follows:
 ```pip3 install mypy-lang```
 
 **Enabling/Disabling mypy**
-If the flake8 linter is to be used by the extension, then enable it as follows either in the User or Workspace settings file:    
+If the mypy linter is to be used by the extension, then enable it as follows either in the User or Workspace settings file:    
 ```json
 "python.linting.mypyEnabled": true
 ```
