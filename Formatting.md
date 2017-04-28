@@ -1,6 +1,6 @@
-#Formatting
+# Formatting
 
-###Default Formatter
+### Default Formatter
 Code formatting is supported using either one of yapf or autopep8.   
 The default code format provider is autopep8.   
 
@@ -8,7 +8,7 @@ The default code format provider is autopep8.
 All samples provided here are for windows.   
 However Mac/Linux paths are also supported.
 
-###AutoPep8
+### AutoPep8
 You can configure the format provider by changing a setting in the User or Workspace settings file as follows:
 ```json
 "python.formatting.provider": "autopep8"
@@ -28,7 +28,7 @@ If this is not the case or you wish to use another version of autopep8, all you 
 "python.formatting.autopep8Path": "c:/path/autopep8.exe"
 ```
 
-###Yapf
+### Yapf
 You can configure the format provider by changing a setting in the User or Workspace settings file as follows:
 ```json
 "python.formatting.provider": "yapf"
