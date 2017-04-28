@@ -77,7 +77,7 @@ Initialize this setting with the arguments to be passed to the python program.
     "type": "python",
     "request": "launch",
     "stopOnEntry": true,
-    "pythonPath": "config.python.pythonPath",
+    "pythonPath": "${config.python.pythonPath}",
     "args": [
         
     ],
