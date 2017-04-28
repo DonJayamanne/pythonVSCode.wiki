@@ -1,4 +1,4 @@
-#Linting
+# Linting
 Linting within the extension is supported on the following:
 * [Pylint](#pylint) (this is the default linter used)
 * [Pep8](#pep8)
@@ -7,7 +7,7 @@ Linting within the extension is supported on the following:
 * [pydocstyle](#pydocstyle)
 * [prospector](#prospector)
 
-###Paths
+### Paths
 All samples provided here are for windows.   
 However Mac/Linux paths are also supported.
 
@@ -31,14 +31,14 @@ This can easily be turned off, once again either within the User or Workspace Se
 ```json
 "python.linting.lintOnSave": false
 ```
-###Maximum number of messages  
+### Maximum number of messages  
 The default maximum number of messages displayed in Visual Studio Code is limited to 100.   
 If this is to be altered, then change the following configuration settings either in the User or Workspace settings file:   
 ```json
 "python.linting.maxNumberOfProblems": 50
 ```
 
-###Pylint  
+### Pylint  
 As mentioned previously, this is the default linter used by the extension.    
 
 **Installing Pylint**  
@@ -92,7 +92,7 @@ For further details please refer [Pylint Command Line Options](https://pylint.re
 # can either give multiple identifier separated by comma (,) or put this option
 # multiple time (only on the command line, not in the configuration file where
 # it should appear only once).
-#disable=
+# disable=
 ```
 - Add the messages to be ignored in the *disable* section.
   
@@ -103,7 +103,7 @@ Custom plugins such as pylint plugin for Django can be easily used by modifying 
 "python.linting.pylintArgs": ["--load-plugins", "pylint_django"]
 ```
 
-###Pep8
+### Pep8
 As mentioned previously, usage of this linter is turned off by the extension.    
 
 **Installing Pep8**
@@ -129,7 +129,7 @@ If this is not the case or you wish to use another version of pep8, all you need
 The options are read from the [pep8] section of the tox.ini file or the setup.cfg file located in any parent folder of the path(s) being processed.   
 For further details refer the following [Options](http://pep8.readthedocs.org/en/latest/intro.html).
 
-###Flake8
+### Flake8
 As mentioned previously, usage of this linter is turned off by the extension.    
 
 **Installing Flake8**
@@ -156,7 +156,7 @@ The user settings are read from the ~/.config/flake8 file (or the ~/.flake8 file
 At the project level, a tox.ini file or a setup.cfg file is read if present. Only the first file is considered. If this file does not have a [flake8] section, no project specific configuration is loaded.   
 For further details refer [Configuration](http://flake8.readthedocs.org/en/latest/config.html).
 
-###mypy
+### mypy
 As mentioned previously, usage of this linter is turned off by the extension.    
 
 **Installing mypy**
