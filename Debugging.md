@@ -42,7 +42,7 @@ Debugging a standard python application is possible by adding the standard confi
 ```
 
 #### program
-This setting points to the fully aualified path of the python program to be debugged.   
+This setting points to the fully qualified path of the python program to be debugged.   
 The recommended value for this setting is ```${file}```.   
 Resulting in the debugging of the active file in the editor.  
 
