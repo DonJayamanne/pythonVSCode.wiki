@@ -17,7 +17,7 @@ Ensure to specify the fully qualified name of the python executable (Mac and Lin
 ## Virtual Environments
 There are two approaches to to getting this extension working in a particular Virtual Environment.
 
-### Option 1<a name="option2v"></a>: Ensure the path to the python interpreter is set in python.pythonPath as defined previously.
+### <a name="option2v"></a>: Ensure the path to the python interpreter is set in python.pythonPath as defined previously.
 
 **Note: Do remember to configure the pythonPath in launch.json as well.**  
 ```json
@@ -27,15 +27,6 @@ There are two approaches to to getting this extension working in a particular Vi
 ```
 **Finally, restart VS Code, necessary for intellisense to work (future release will not require a restart)**  
 **Ensure the libraries/modules you plan on using for linting are also installed within this virtual environment.**
-
-### Option 2<a name="option1v"></a>: Activate the Virtual Environment from your Terminal/Command Window and then launch VS Code.
-1. **Ensure none of the Python paths are configured in the settings.json file (leave them to their defaults).**
-2. Open your terminal (command) window and activate the relevant Python environment
-3. **Close all instances of VS Code**  
-3. Next, launch VS Code from that same terminal (command window) session  
-```
-(venv) ter@minal:~$ code .
-```
 
 ### Python Version used for debugging
 Details on configuration settings for debugging can be found here [Debugging](https://github.com/DonJayamanne/pythonVSCode/wiki/Debugging).    
