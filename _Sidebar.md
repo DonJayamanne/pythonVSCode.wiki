@@ -52,4 +52,4 @@
     + [Formatting](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Formatting)
     + [Jupyter](https://github.com/DonJayamanne/pythonVSCode/wiki/Troubleshooting-Jupyter)
     + Others
-* [Roadmap](https://donjayamanne.github.io/pythonVSCodeDocs/docs/roadmap/)
+* [Roadmap](https://github.com/Microsoft/vscode-python)
