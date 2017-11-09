@@ -1,11 +1,1 @@
-- Create a file named xyz.py in the root directory 
-- Add the following code 
-```python
-import pytest
-pytest.main()
-```
-- Add a break point in you test method (the test method you wish to debug) 
-- Start debugging
-
-## Warning:
-Using ```pytest-cov``` in the pytest options will prevent the debugger from function correctly.
+[Debugging](https://code.visualstudio.com/docs/python/unit-testing#_debugging-tests)
