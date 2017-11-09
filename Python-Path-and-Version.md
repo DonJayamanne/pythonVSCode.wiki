@@ -1,1 +1,1 @@
-[Editing Python in VS Code](https://code.visualstudio.com/docs/python/editing)
+[Configuring Python Environments](https://code.visualstudio.com/docs/python/environments)
