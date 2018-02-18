@@ -1,1 +1,0 @@
-[Unable to capture user input while debugging](https://code.visualstudio.com/docs/python/debugging#_unable-to-capture-user-input-while-debugging)
