@@ -1,1 +1,0 @@
-[Editing Python in VS Code](https://code.visualstudio.com/docs/python/editing)
