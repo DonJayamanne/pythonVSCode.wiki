@@ -1,1 +1,0 @@
-[Debugging](https://code.visualstudio.com/docs/python/debugging)
